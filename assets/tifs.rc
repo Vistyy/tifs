@@ -1,0 +1,21 @@
+#include <windows.h>
+101 ICON "assets/tifs.ico"
+1 RT_MANIFEST "assets/tifs.manifest"
+
+201 DIALOGEX 0, 0, 300, 233
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Tifs settings"
+FONT 10, "Segoe UI"
+BEGIN
+    ICON 101, -1, 16, 12, 12, 12, SS_REALSIZECONTROL
+    LTEXT "Tifs", -1, 32, 12, 120, 12
+    LTEXT "Connect to Herdr", 1003, 16, 32, 268, 28, SS_NOPREFIX
+    LTEXT "Choose an OpenSSH host or enter its address. Tifs reads agent status; your credentials stay with OpenSSH.", 1004, 16, 66, 268, 25, SS_NOPREFIX
+    LTEXT "&SSH host", 1005, 16, 97, 268, 10
+    COMBOBOX 1001, 16, 110, 268, 70, CBS_DROPDOWN | CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    LTEXT "", 1002, 16, 131, 268, 32, SS_NOPREFIX
+    CHECKBOX "Start Tifs when I &sign in", 1006, 16, 165, 268, 12, WS_TABSTOP
+    LTEXT "", 1007, 27, 180, 257, 23, SS_NOPREFIX
+    DEFPUSHBUTTON "Connect", IDOK, 145, 206, 72, 17
+    PUSHBUTTON "Close", IDCANCEL, 222, 206, 62, 17
+END
